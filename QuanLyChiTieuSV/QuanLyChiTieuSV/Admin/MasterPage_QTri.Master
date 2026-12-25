@@ -1,0 +1,53 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="MasterPage_QTri.master.cs" Inherits="QuanLyChiTieuSV.Admin.MasterPage_QTri" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title>Quản trị - Quản lý chi tiêu sinh viên</title>
+    <link href="~/Content/style.css" rel="stylesheet" type="text/css" />
+    <link href="~/Content/admin.css" rel="stylesheet" type="text/css" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div class="qt-wrapper">
+
+            <div class="qt-sidebar">
+                <div class="qt-logo">
+                    QUẢN TRỊ
+                    <span>Quản lý chi tiêu sinh viên - ĐH Hạ Long</span>
+                </div>
+                <div class="qt-menu">
+                    <a href="Default.aspx">Tổng quan</a>
+                    <asp:Panel ID="pnl_menu_admin" runat="server">
+                        <a href="QT_Nguoidung.aspx">Người dùng &amp; phân quyền</a>
+                        <a href="QT_Giaodich.aspx">Quản lý giao dịch</a>
+                    </asp:Panel>
+                    <a href="QT_Danhmuc.aspx">Danh mục hệ thống</a>
+                    <a href="QT_Baiviet.aspx">Bài viết</a>
+                </div>
+            </div>
+
+            <div class="qt-main">
+                <div class="qt-top">
+                    Xin chào, <b><asp:Label ID="lb_hoten" runat="server"></asp:Label></b>
+                    <span class="vai-tro"><asp:Label ID="lb_vaitro" runat="server"></asp:Label></span>
+                    <asp:LinkButton ID="lkb_thoat" runat="server" OnClick="lkb_thoat_Click">Thoát</asp:LinkButton>
+                </div>
+
+                <div class="qt-content">
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                    </asp:ContentPlaceHolder>
+                </div>
+
+                <div class="qt-footer">
+                    Sinh viên thực hiện: [Họ và tên của bạn] - Lớp: [Tên lớp của bạn]
+                </div>
+            </div>
+
+        </div>
+    </form>
+</body>
+</html>

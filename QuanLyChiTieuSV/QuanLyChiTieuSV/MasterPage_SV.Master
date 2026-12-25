@@ -1,0 +1,49 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="MasterPage_SV.master.cs" Inherits="QuanLyChiTieuSV.MasterPage_SV" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title>Quản lý chi tiêu sinh viên - Đại học Hạ Long</title>
+    <link href="~/Content/style.css" rel="stylesheet" type ="text/css" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div class="wrapper">
+
+            <div class="header">
+                <div class="logo">
+                    <div class="ten-web">QUẢN LÝ CHI TIÊU SINH VIÊN</div>
+                    <div class="ten-truong">Trường Đại học Hạ Long</div>
+                </div>
+                <div class="user-box">
+                    Xin chào, <b><asp:Label ID="lb_hoten" runat="server"></asp:Label></b>
+                    <asp:LinkButton ID="lkb_thoat" runat="server" OnClick="lkb_thoat_Click">Thoát</asp:LinkButton>
+                </div>
+            </div>
+
+            <div class="menu">
+                <a href="Trangchu.aspx">Trang chủ</a>
+                <a href="Giaodich.aspx">Thu / Chi</a>
+                <a href="Danhmuc.aspx">Danh mục</a>
+                <a href="Ngansach.aspx">Ngân sách</a>
+                <a href="Baocao.aspx">Báo cáo</a>
+                <a href="Meotaichinh.aspx">Mẹo tài chính</a>
+                <a href="Hoso.aspx">Hồ sơ</a>
+            </div>
+
+            <div class="content">
+                <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                </asp:ContentPlaceHolder>
+            </div>
+
+            <div class="footer">
+                Sinh viên thực hiện: [Họ và tên của bạn] - Lớp: [Tên lớp của bạn]
+            </div>
+
+        </div>
+    </form>
+</body>
+</html>
